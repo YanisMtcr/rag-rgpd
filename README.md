@@ -9,8 +9,8 @@ Full-speed recording: [assets/demo.mp4](assets/demo.mp4)
 ## Run it
 
 ```bash
-git clone https://github.com/YanisMtcr/rag-rgpd.git
-cd rag-rgpd
+git clone https://github.com/YanisMtcr/GdprRagAssistant.git
+cd GdprRagAssistant
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
